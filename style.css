@@ -1,0 +1,145 @@
+body {
+  background: linear-gradient(to top, #222, #555);
+}
+
+
+
+
+
+.main{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+     padding-top: 50px;
+     border:2px solid black;
+     
+}
+.robot{
+    position:relative;
+    
+  filter: drop-shadow(0 10px 10px rgba(135, 134, 134, 0.5));
+}
+
+
+
+
+.head{
+    width: 90px;
+    height:90px;
+    border-radius: 50%;
+    background-color: rgb(214, 114, 232);
+    position: relative;
+    margin: 0 auto;
+    animation: danceHead 1s infinite alternate;
+    top:-20px;
+    border: 2px solid rgb(93, 6, 101);
+    margin-left: -3px;
+    
+    
+    
+
+}
+.eye{
+    display: flex;
+    gap:30px;
+    margin-top: 5px;
+
+}
+.left_eye{
+    margin-left: 12px;
+}
+.right_eye{
+    margin-left: -5px;
+}
+.mouth{
+    margin-left: 35px;
+    font-size: 40px;
+    margin-top:-25px;
+}
+.middle{
+    height: 150px;
+    width: 90px;
+    background-color: rgb(93, 6, 101);
+    margin-top: -20px;
+    position: relative;
+    border-radius: 20px;
+    border: rgb(251, 0, 255) 2px solid;
+ 
+}
+.left_hand{
+    height: 90px;
+    width:20px;
+    background-color: rgb(251, 0, 255);
+    margin-left: -15px;
+    margin-top: -120px;
+    transform-origin: top center;
+    animation: danceArm 1s infinite alternate;
+    border-bottom: 10px solid black;
+    border-radius: 10px ;
+}
+.right_hand{
+    height: 90px;
+    width:20px;
+    background-color: rgb(251, 0, 255);
+   margin-left: 85px;
+   margin-top: -100px;
+   border-bottom: 10px solid black;
+   transform-origin: top center;
+    animation: danceArm 1s infinite alternate;
+    animation-delay: 0.5s;
+     border-radius: 10px ;
+}
+.legs{
+    display: flex;
+    gap:60px;
+}
+.left_leg{
+    height: 100px;
+    width: 20px;
+    background-color: rgb(251, 0, 255);
+    margin-top: 8px;
+    border-bottom: 20px solid black;
+    transform-origin: top center;
+    animation: danceLeg 1s infinite alternate;
+     border-radius: 10px ;
+     /* border:rgb(93, 6, 101); */
+}
+.right_leg{
+    height: 100px;
+    width: 20px;
+    background-color: rgb(251, 0, 255);
+    margin-top: 8px;
+    border-bottom: 20px solid black;
+    transform-origin: top center;
+    animation: danceLeg 1s infinite alternate;
+    animation-delay: 0.5s;
+     border-radius: 10px ;
+     /* border:rgb(93, 6, 101); */
+
+}
+@keyframes danceHead {
+  
+     0% { transform: rotate(0deg); }
+    50% { transform: rotate(15deg); }
+    100% { transform: rotate(-15deg); }
+}
+
+@keyframes danceArm {
+    0% {
+         transform: rotate(0deg); 
+        }
+    50% { 
+        transform: rotate(30deg);
+     }
+    100% {
+         transform: rotate(-30deg); }
+}
+
+@keyframes danceLeg {
+    0% { transform: rotate(0deg); }
+    50% { transform: rotate(20deg); }
+    100% { transform: rotate(-20deg); }
+}
+
+
+
